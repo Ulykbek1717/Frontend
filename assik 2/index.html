@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Webpage Layout - Divs + Floats</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f7fb;
+            color: #1f2937;
+        }
+
+        /* Header */
+        .header {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .header .title {
+            margin: 0;
+        }
+
+        /* Navigation bar */
+        .nav {
+            background-color: #0ea5e9;
+            padding: 10px 16px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .nav .links a {
+            display: inline-block;
+            margin-right: 14px;
+            padding: 8px 12px;
+            color: #ffffff;
+            text-decoration: none;
+            background-color: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 6px;
+            transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .nav .links a:hover {
+            background-color: #ffffff;
+            color: #0ea5e9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        /* Main two-column area using floats */
+        .main {
+            padding: 16px;
+        }
+
+        .sidebar {
+            float: left;
+            width: 25%;
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            padding: 16px;
+            box-sizing: border-box;
+        }
+        .sidebar .menu-title {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #111827;
+        }
+        .sidebar .menu-item {
+            margin-bottom: 8px;
+            padding: 8px 10px;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            background-color: #f9fafb;
+            transition: background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .sidebar .menu-item:hover {
+            background-color: #eef2ff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        .sidebar .menu-item a {
+            color: #1e3a8a;
+            text-decoration: none;
+            display: block;
+        }
+
+        .content {
+            float: right;
+            width: 70%;
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .content h2 {
+            margin-top: 0;
+            color: #111827;
+        }
+
+        /* Clearfix for the main container to contain floats */
+        .clearfix:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Footer */
+        .footer {
+            clear: both;
+            background-color: #111827;
+            color: #e5e7eb;
+            text-align: center;
+            padding: 14px 10px;
+            margin-top: 16px;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+    <!-- No Flexbox or Grid used; layout accomplished with floats and simple positioning -->
+    <!-- All sections are divs per requirement -->
+    <!-- Navigation links are anchored to in-page sections (tasks) -->
+    
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <h1 class="title">My Website</h1>
+    </div>
+
+    <!-- Navigation bar with 4 links -->
+    <div class="nav">
+        <div class="links">
+            <a href="#home">Home</a>
+            <a href="#task1">Task 1</a>
+            <a href="#task2">Task 2</a>
+            <a href="#task3">Task 3</a>
+        </div>
+    </div>
+
+    <!-- Main area: Sidebar left, Content right -->
+    <div class="main clearfix">
+        <!-- Sidebar menu on the left -->
+        <div class="sidebar">
+            <h3 class="menu-title">Menu</h3>
+            <div class="menu-item"><a href="#item1">Menu Item 1</a></div>
+            <div class="menu-item"><a href="#item2">Menu Item 2</a></div>
+            <div class="menu-item"><a href="#item3">Menu Item 3</a></div>
+        </div>
+
+        <!-- Main content (Aside) on the right -->
+        <div class="content" id="home">
+            <h2>Welcome to the Aside Section</h2>
+            <p id="task1">This is a simple two-column layout built only with div elements and CSS floats. The sidebar is floated to the left and this content area is floated to the right. Navigation links above lead to in-page anchors.</p>
+            <h3 id="task2">Heading for Task 2</h3>
+            <p>Style customizations include background colors, padding, borders, margins, and subtle box-shadows to separate sections visually.</p>
+            <h3 id="task3">Heading for Task 3</h3>
+            <p>Hover over the navigation links and sidebar items to see interactive effects.</p>
+        </div>
+    </div>
+
+    <!-- Footer at the bottom -->
+    <div class="footer">
+        &copy; 2025 My Website. All rights reserved.
+    </div>
+</body>
+</html>

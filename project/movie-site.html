@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieLand - Online Cinema</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-film"></i> MovieLand</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#movies" class="nav-link">Movies</a></li>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#series" class="nav-link">TV Series</a></li>
+                    <li><a href="#top-rated" class="nav-link">Top Rated</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search movies...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to MovieLand</h2>
+                <button class="cta-btn" onclick="showAddMovieModal()">
+                    <i class="fas fa-plus"></i> Add Movie
+                </button>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filters">
+            <div class="container">
+                <div class="filter-group">
+                    <label for="genreFilter">Genre:</label>
+                    <select id="genreFilter">
+                        <option value="">All genres</option>
+                        <option value="action">Action</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="drama">Drama</option>
+                        <option value="horror">Horror</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                        <option value="romance">Romance</option>
+                        <option value="thriller">Thriller</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="yearFilter">Year:</label>
+                    <select id="yearFilter">
+                        <option value="">All years</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                        <option value="2020">2020</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="ratingFilter">Rating:</label>
+                    <select id="ratingFilter">
+                        <option value="">All ratings</option>
+                        <option value="9">9+</option>
+                        <option value="8">8+</option>
+                        <option value="7">7+</option>
+                        <option value="6">6+</option>
+                    </select>
+                </div>
+                <button id="clearFilters" class="clear-btn">Clear Filters</button>
+            </div>
+        </section>
+
+        <!-- Movies Grid -->
+        <section id="movies" class="movies-section">
+            <div class="container">
+                <h2>Movies</h2>
+                <div id="moviesGrid" class="movies-grid">
+                    <!-- Movies will be dynamically added here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Series Section -->
+        <section id="series" class="series-section">
+            <div class="container">
+                <h2>TV Series</h2>
+                <div id="seriesGrid" class="movies-grid">
+                    <!-- Series will be dynamically added here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Rated Section -->
+        <section id="top-rated" class="top-rated-section">
+            <div class="container">
+                <h2>Top Rated</h2>
+                <div id="topRatedGrid" class="movies-grid">
+                    <!-- Top rated movies will be dynamically added here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Add Movie Modal -->
+    <div id="addMovieModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAddMovieModal()">&times;</span>
+            <h2>Add a New Movie</h2>
+            <form id="addMovieForm">
+                <div class="form-group">
+                    <label for="movieTitle">Movie Title:</label>
+                    <input type="text" id="movieTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="movieYear">Release Year:</label>
+                    <input type="number" id="movieYear" min="1900" max="2024" required>
+                </div>
+                <div class="form-group">
+                    <label for="movieGenre">Genre:</label>
+                    <select id="movieGenre" required>
+                        <option value="action">Action</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="drama">Drama</option>
+                        <option value="horror">Horror</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                        <option value="romance">Romance</option>
+                        <option value="thriller">Thriller</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="movieRating">Rating (1-10):</label>
+                    <input type="number" id="movieRating" min="1" max="10" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="movieDescription">Description:</label>
+                    <textarea id="movieDescription" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="moviePoster">Poster URL:</label>
+                    <input type="url" id="moviePoster" placeholder="https://example.com/poster.jpg">
+                </div>
+                <div class="form-group">
+                    <label for="movieDirector">Director:</label>
+                    <input type="text" id="movieDirector" required>
+                </div>
+                <div class="form-group">
+                    <label for="movieDuration">Duration (min):</label>
+                    <input type="number" id="movieDuration" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="movieType">Type:</label>
+                    <select id="movieType" required>
+                        <option value="movie">Movie</option>
+                        <option value="series">Series</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Add Movie</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Movie Details Modal -->
+    <div id="movieDetailsModal" class="modal">
+        <div class="modal-content movie-details-content">
+            <span class="close" onclick="closeMovieDetailsModal()">&times;</span>
+            <div id="movieDetails">
+                <!-- Movie details will be dynamically added here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MovieHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
