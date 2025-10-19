@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .calc input { 
+            width: 120px; 
+            padding: 6px 8px; 
+            border-radius: 6px; 
+            border: 1px solid #2b3648; 
+            background: #ffffff; 
+            color: var(--fg); 
+    }
+    
+    .calc .button-row button { 
+        min-width: 84px; 
+    }
+    </style>
+    </head>
+<body>
+    <!-- Task 7. Calculator -->
+    <section id="task-7">
+      <h2>Task 7. Calculator</h2>
+      <div class="calc">
+        <input id="num-a" type="number" placeholder="A" />
+        <input id="num-b" type="number" placeholder="B" />
+        <div class="button-row">
+          <button data-op="add">Add</button>
+          <button data-op="sub">Subtract</button>
+          <button data-op="mul">Multiply</button>
+          <button data-op="div">Divide</button>
+        </div>
+        <p>Result: <span id="calc-result">—</span></p>
+      </div>
+    </section>
+    <script src="task7.js"></script>
+    <button><a href="index.html">Back to main</a></button>
+</body>
+</html>
