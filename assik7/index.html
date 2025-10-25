@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Task 0: Setup -->
+    <div class="task-section">
+        <h2 class="task-title">Task 0: Setup</h2>
+        <div class="demo-box">
+            <button id="test-jquery">Test jQuery</button>
+        </div>
+    </div>
+    
+    <!-- Task 1: Selectors & CSS -->
+    <div class="task-section">
+        <h2 class="task-title">Task 1: Selectors & CSS</h2>
+        <div class="demo-box">
+            <p id="demo-paragraph">This is a paragraph with ID.</p>
+            <p class="demo-class">This is a paragraph with class.</p>
+            <div>This is a div element.</div>
+            
+            <button id="change-text">Change Text</button>
+            <button id="change-html">Change HTML</button>
+            <button id="change-css">Change CSS</button>
+            <button id="reset-styles">Reset Styles</button>
+        </div>
+    </div>
+    
+    <!-- Task 2: Visibility Methods -->
+    <div class="task-section">
+        <h2 class="task-title">Task 2: Visibility Methods</h2>
+        <div class="demo-box">
+            <p id="hide-show-paragraph">My name is Ulykbek</p>
+            <button id="hide-btn">Hide</button>
+            <button id="show-btn">Show</button>
+            <button id="toggle-btn">Toggle</button>
+        </div>
+    </div>
+    
+    <!-- Task 3: Fade Methods -->
+    <div class="task-section">
+        <h2 class="task-title">Task 3: Fade Methods</h2>
+        <div class="demo-box">
+            <img id="fade-image" src="photo.jpg" alt="Fade Demo" class="demo-image">
+            <br>
+            <button id="fade-in-btn">Fade In</button>
+            <button id="fade-out-btn">Fade Out</button>
+            <button id="fade-toggle-btn">Fade Toggle</button>
+        </div>
+    </div>
+    
+    <!-- Task 4: Slide Methods -->
+    <div class="task-section">
+        <h2 class="task-title">Task 4: Slide Methods</h2>
+        <div class="demo-box">
+            <div class="collapsible-panel">
+                <h3 class="panel-header">Click to toggle content</h3>
+                <div class="panel-content">
+                    <p>Panel content goes here.</p>
+                </div>
+            </div>
+            <button id="slide-up-btn">Slide Up</button>
+            <button id="slide-down-btn">Slide Down</button>
+            <button id="slide-toggle-btn">Slide Toggle</button>
+        </div>
+    </div>
+    
+    <!-- Task 5: Add & Remove Elements -->
+    <div class="task-section">
+        <h2 class="task-title">Task 5: Add & Remove Elements</h2>
+        <div class="demo-box">
+            <ul id="dynamic-list">
+                <li>item 1</li>
+                <li>item 2</li>
+            </ul>
+            <input type="text" id="new-item-input" placeholder="Enter new item">
+            <button id="add-item-btn">Add Item</button>
+            <button id="remove-item-btn">Remove Last Item</button>
+            <button id="prepend-item-btn">Add to Beginning</button>
+        </div>
+    </div>
+    
+    <!-- Task 6: Modifying Attributes -->
+    <div class="task-section">
+        <h2 class="task-title">Task 6: Modifying Attributes</h2>
+        <div class="demo-box">
+            <img id="dynamic-image" src="photo.jpg" alt="Dynamic Image" class="demo-image">
+            <br>
+            <a id="dynamic-link" href="https://www.google.com" target="_blank">Visit Google</a>
+            <br><br>
+            <button id="change-image-btn">Change Image</button>
+            <button id="change-link-btn">Change Link</button>
+        </div>
+    </div>
+    
+    <!-- Task 7: Form Interaction -->
+    <div class="task-section">
+        <h2 class="task-title">Task 7: Form Interaction</h2>
+        <div class="demo-box">
+            <form id="live-form">
+                <input type="text" id="name-input" placeholder="Enter your name">
+                <input type="email" id="email-input" placeholder="Enter your email">
+            </form>
+            <div class="live-display" id="live-display">
+                <strong>Live:</strong><br>
+                Name: <span id="name-display">-</span><br>
+                Email: <span id="email-display">-</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Task 8: Basic Animation -->
+    <div class="task-section">
+        <h2 class="task-title">Task 8: Basic Animation</h2>
+        <div class="demo-box">
+            <div id="animated-box" class="animated-box"></div>
+            <button id="animate-size-btn">Animate Size</button>
+            <button id="animate-position-btn">Animate Position</button>
+            <button id="reset-animation-btn">Reset</button>
+        </div>
+    </div>
+    
+    <!-- Task 9: Sequential Animations -->
+    <div class="task-section">
+        <h2 class="task-title">Task 9: Sequential Animations</h2>
+        <div class="demo-box">
+            <div id="sequential-box" class="animated-box" style="background: #9b59b6;"></div>
+            <button id="start-sequence-btn">Start Sequence</button>
+            <button id="reset-sequence-btn">Reset</button>
+        </div>
+    </div>
+    
+    <!-- Task 10: Combined Animation -->
+    <div class="task-section">
+        <h2 class="task-title">Task 10: Combined Animation</h2>
+        <div class="demo-box">
+            <div id="combined-box" class="animated-box" style="background: #f39c12;"></div>
+            <button id="combined-animate-btn">Combined Animation</button>
+            <button id="reset-combined-btn">Reset</button>
+        </div>
+    </div>
+    
+    <!-- Task 11: Mini Project - Image Gallery -->
+    <div class="task-section">
+        <h2 class="task-title">Task 11: Mini Project - Interactive Image Gallery</h2>
+        <div class="demo-box">
+            <div class="image-gallery" id="image-gallery">
+    <img src="https://i.pinimg.com/736x/31/e7/41/31e741e4c7776682ec8f659536def868.jpg" 
+         alt="Image 1" class="thumbnail" 
+         data-full="https://i.pinimg.com/736x/7e/7d/bb/7e7dbb12b2ddffb2f46a2867537db6db.jpg">
+
+    <img src="https://i.pinimg.com/736x/aa/cf/fc/aacffcbbaac2bc4ae40bb61131394e8f.jpg" 
+         alt="Image 2" class="thumbnail" 
+         data-full="https://i.pinimg.com/736x/aa/cf/fc/aacffcbbaac2bc4ae40bb61131394e8f.jpg">
+
+    <img src="https://i.pinimg.com/1200x/8d/f8/b7/8df8b79d6f8a17692d31b9ac52231bb3.jpg" 
+         alt="Image 3" class="thumbnail" 
+         data-full="https://i.pinimg.com/1200x/8d/f8/b7/8df8b79d6f8a17692d31b9ac52231bb3.jpg">
+
+    <img src="https://i.pinimg.com/736x/bc/99/d7/bc99d78eb25f0c5e02ce9ac8c9717b8e.jpg" 
+         alt="Image 4" class="thumbnail" 
+         data-full="https://i.pinimg.com/736x/bc/99/d7/bc99d78eb25f0c5e02ce9ac8c9717b8e.jpg">
+</div>
+
+            
+            <div class="gallery-modal" id="gallery-modal">
+                <span class="close-modal">&times;</span>
+                <div class="modal-content">
+                    <img class="modal-image" id="modal-image" src="" alt="">
+                </div>
+            </div>
+            
+            <button id="fade-gallery-btn">Fade Gallery</button>
+            <button id="show-gallery-btn">Show Gallery</button>
+        </div>
+    </div>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
