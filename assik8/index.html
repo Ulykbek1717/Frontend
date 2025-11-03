@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopLite — Home</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">ShopLite</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMain" aria-controls="navbarsMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cart-count" class="badge bg-success ms-1">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="mt-5 pt-4">
+    <div class="container">
+      <!-- Hero Carousel -->
+      <div id="heroCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner rounded shadow-sm overflow-hidden">
+              <div class="carousel-item active" data-bs-interval="4000">
+                <img src="https://cdn0.vox-cdn.com/uploads/chorus_asset/file/6384159/final_cb_0086.0.jpg"
+                        class="d-block w-100 object-cover" alt="Online shopping banner">
+                    <div class="carousel-caption d-none d-md-block text-start">
+                    <h5 class="fw-bold">Welcome to ShopLite</h5>
+                    <p>The best deals and fast delivery.</p>
+                    <a class="btn btn-primary btn-sm" href="products.html">Shop Now</a>
+                </div>
+          </div>
+
+
+
+          <div class="carousel-item" data-bs-interval="4000">
+            <img src="https://images.unsplash.com/photo-1561715276-a2d087060f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                class="d-block w-100 object-cover" alt="New arrivals banner">
+            <div class="carousel-caption d-none d-md-block text-end">
+              <h5 class="fw-bold">New Arrivals</h5>
+              <p>Discover our latest collection.</p>
+            </div>
+          </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <!-- Features -->
+      <section class="mb-5">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="p-4 bg-light rounded h-100">
+              <h5 class="fw-semibold">Fast Delivery</h5>
+              <p class="text-muted mb-0">We ship within 24 hours across the country.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 bg-light rounded h-100">
+              <h5 class="fw-semibold">Quality Guarantee</h5>
+              <p class="text-muted mb-0">All products are checked before shipping.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-4 bg-light rounded h-100">
+              <h5 class="fw-semibold">24/7 Support</h5>
+              <p class="text-muted mb-0">We are re always here to help you.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="text-center py-5 bg-primary text-white rounded">
+        <h3 class="mb-3">Ready to start shopping?</h3>
+        <a href="products.html" class="btn btn-light">Browse Catalog</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-5 py-4 bg-dark text-white-50">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <span>© <span id="year"></span> ShopLite@org.com by Ulykbek</span>
+      <div>
+        <a href="about.html" class="link-light text-decoration-none me-3">About Us</a>
+        <a href="products.html" class="link-light text-decoration-none">Catalog</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- App JS -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
